@@ -77,3 +77,44 @@ Record the actual results of each activity and attach screenshots.
 ## 6. Conclusion
 
 This lab provides practical exposure to Linux networking commands, local network discovery and packet analysis.
+## 7. Practical Observations
+
+### Activity 1 – Linux User Identification
+Command: `whoami`
+
+Result: The current Linux username was identified as `jasme`.
+
+### Activity 2 – Network Interface Identification
+Command: `ip addr`
+
+Result: The system displayed loopback and eth0 network interfaces. The eth0 interface was active.
+
+### Activity 3 – Listening Network Sockets
+Command: `ss -tuln`
+
+Result: TCP and UDP socket information was displayed, including DNS-related entries.
+
+### Activity 4 – Nmap
+Status: Pending practical execution.
+
+### Activity 5 – Wireshark
+Status: Pending practical execution.
+### Activity 5 – Wireshark DNS Packet Analysis
+
+**Tool:** Wireshark
+
+**Display Filter:** `dns`
+
+**Observations:**
+
+1. Captured DNS packets from the Wi-Fi interface.
+2. Identified DNS query and response packets.
+3. Observed A and AAAA DNS record queries.
+4. Examined packet source, destination, protocol and length.
+5. Understood how DNS requests and responses work.
+
+**Result:**
+
+Successfully captured and analysed DNS traffic using Wireshark.
+
+**Evidence:** Wireshark DNS capture screenshot.
